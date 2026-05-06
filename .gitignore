@@ -1,0 +1,7 @@
+gamezone-env/
+__pycache__/
+*.db
+*.pyc
+.env
+gamezone-frontend/node_modules/
+gamezone-frontend/dist/
